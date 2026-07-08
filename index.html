@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FrostFuel - creative brand offering video editing, cinematic reels, and content production services.">
+    <title>FrostFuel | Cinematic Stories</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <script defer src="main.js"></script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">FROSTFUEL</div>
+        <ul class="nav-links">
+            <li><a href="#portfolio">Work</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#payments">Pricing</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+        <a href="#bookings" class="btn btn-primary">Book Now</a>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content fade-in-up">
+                <h1 class="hero-title glitch" data-text="FROSTFUEL">FROSTFUEL</h1>
+                <p class="hero-tagline">Fueling Stories with Cinematic Power</p>
+                <div class="hero-ctas">
+                    <a href="#bookings" class="btn btn-primary">Book Now</a>
+                    <a href="#portfolio" class="btn btn-outline">View Work</a>
+                </div>
+            </div>
+            <!-- Dynamic motion blur/glitch effect background -->
+            <div class="bg-effects">
+                <div class="blur-blob blob-1"></div>
+                <div class="blur-blob blob-2"></div>
+            </div>
+        </section>
+        
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio-section reveal">
+            <h2 class="section-title">Our <span>Work</span></h2>
+            <div class="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-video-placeholder neon-border">
+                        <span class="play-icon">▶</span>
+                        <div class="hover-video-sim"></div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Cyberpunk City Edit</h3>
+                        <p>Cinematic Reels</p>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-video-placeholder neon-border">
+                        <span class="play-icon">▶</span>
+                        <div class="hover-video-sim"></div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Neon Nights Ad</h3>
+                        <p>Commercial</p>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-video-placeholder neon-border">
+                        <span class="play-icon">▶</span>
+                        <div class="hover-video-sim"></div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Eclipse Short Film</h3>
+                        <p>Short Films</p>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-video-placeholder neon-border">
+                        <span class="play-icon">▶</span>
+                        <div class="hover-video-sim"></div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Rhythm & Flow</h3>
+                        <p>Music Video</p>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-video-placeholder neon-border">
+                        <span class="play-icon">▶</span>
+                        <div class="hover-video-sim"></div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Velocity Sports Brand</h3>
+                        <p>Promo</p>
+                    </div>
+                </div>
+                <!-- Project 6 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-video-placeholder neon-border">
+                        <span class="play-icon">▶</span>
+                        <div class="hover-video-sim"></div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Abstract Motion</h3>
+                        <p>Visual Arts</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section reveal">
+            <h2 class="section-title">Our <span>Services</span></h2>
+            <div class="services-grid">
+                <div class="service-card glass-panel">
+                    <div class="service-icon">✂️</div>
+                    <h3 class="service-title">Video Editing</h3>
+                    <p>High-end narrative and commercial cutting with precise pacing.</p>
+                </div>
+                <div class="service-card glass-panel">
+                    <div class="service-icon">📱</div>
+                    <h3 class="service-title">Reel Creation</h3>
+                    <p>Optimized, high-retention short form content for socials.</p>
+                </div>
+                <div class="service-card glass-panel">
+                    <div class="service-icon">🎨</div>
+                    <h3 class="service-title">Color Grading</h3>
+                    <p>Cinematic and vibrant looks tailored to your brand's style.</p>
+                </div>
+                <div class="service-card glass-panel">
+                    <div class="service-icon">📈</div>
+                    <h3 class="service-title">Content Strategy</h3>
+                    <p>Data-driven planning to maximize your reach and conversion.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bookings Section -->
+        <section id="bookings" class="bookings-section reveal">
+            <h2 class="section-title">Book <span>FrostFuel</span></h2>
+            <div class="booking-container glass-panel">
+                <form class="booking-form" onsubmit="event.preventDefault();">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="project-type">Project Type</label>
+                        <select id="project-type" required>
+                            <option value="">Select a project type...</option>
+                            <option value="reel">Cinematic Reel</option>
+                            <option value="commercial">Commercial / Ad</option>
+                            <option value="short">Short Film</option>
+                            <option value="music-video">Music Video</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="budget">Estimated Budget</label>
+                        <input type="text" id="budget" placeholder="$1000+" required>
+                    </div>
+                    <div class="form-group align-date">
+                        <label for="deadline">Target Deadline</label>
+                        <input type="date" id="deadline" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">Request Booking</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Waiting List Section -->
+        <section id="waitlist" class="waitlist-section reveal">
+            <div class="waitlist-content">
+                <h2 class="section-title">High <span>Demand</span></h2>
+                <p>We take on a limited number of select projects per month to ensure absolute cinematic quality. Join the waitlist for priority booking.</p>
+                <form class="waitlist-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Enter your email" required class="waitlist-input">
+                    <button type="submit" class="btn btn-primary">Join Waitlist</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Hiring Section -->
+        <section id="hiring" class="hiring-section reveal">
+            <h2 class="section-title">Join the <span>Team</span></h2>
+            <p class="hiring-subtitle">Are you a master of the cut? We are always looking for elite editors and visionaries.</p>
+            <div class="hiring-container glass-panel">
+                <form class="hiring-form" onsubmit="event.preventDefault();">
+                    <div class="form-group">
+                        <label for="applicant-name">Name</label>
+                        <input type="text" id="applicant-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="portfolio-link">Portfolio Link</label>
+                        <input type="url" id="portfolio-link" placeholder="https://" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="skills">Primary Skills</label>
+                        <input type="text" id="skills" placeholder="Premiere Pro, DaVinci Resolve, After Effects" required>
+                    </div>
+                    <div class="form-group upload-group">
+                        <label for="resume-upload" class="upload-label">
+                            <span class="upload-icon">📁</span>
+                            <span>Upload Resume / Cover Letter</span>
+                        </label>
+                        <input type="file" id="resume-upload" hidden>
+                    </div>
+                    <button type="submit" class="btn btn-outline submit-btn">Submit Application</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Payments / Pricing Section -->
+        <section id="payments" class="payments-section reveal">
+            <h2 class="section-title">Our <span>Rates</span></h2>
+            <div class="pricing-grid">
+                <!-- Starter -->
+                <div class="pricing-card glass-panel">
+                    <h3>Starter</h3>
+                    <div class="price"><span>$</span>500</div>
+                    <p class="pricing-desc">Perfect for single reel edits or short form promos.</p>
+                    <ul class="pricing-features">
+                        <li>✓ 1 Cinematic Reel</li>
+                        <li>✓ Basic Color Grading</li>
+                        <li>✓ 2 Revisions</li>
+                        <li>✓ 48hr Delivery</li>
+                    </ul>
+                    <button class="btn btn-outline w-100" onclick="alert('Simulating payment gateway...')">Proceed to Payment</button>
+                </div>
+                <!-- Pro -->
+                <div class="pricing-card glass-panel featured-card">
+                    <div class="popular-badge">Most Popular</div>
+                    <h3>Pro</h3>
+                    <div class="price"><span>$</span>1500</div>
+                    <p class="pricing-desc">Full commercial edit with premium sound design.</p>
+                    <ul class="pricing-features">
+                        <li>✓ Up to 1 min Commercial</li>
+                        <li>✓ Advanced Color Grading</li>
+                        <li>✓ Premium Sound Design</li>
+                        <li>✓ 5 Revisions</li>
+                    </ul>
+                    <button class="btn btn-primary w-100" onclick="alert('Simulating payment gateway...')">Proceed to Payment</button>
+                </div>
+                <!-- Premium -->
+                <div class="pricing-card glass-panel">
+                    <h3>Premium</h3>
+                    <div class="price"><span>$</span>3500+</div>
+                    <p class="pricing-desc">Bespoke short films and massive campaign projects.</p>
+                    <ul class="pricing-features">
+                        <li>✓ Short Film / Music Video</li>
+                        <li>✓ Cinematic Look Development</li>
+                        <li>✓ VFX & Compositing</li>
+                        <li>✓ Dedicated Content Strategy</li>
+                    </ul>
+                    <button class="btn btn-outline w-100" onclick="alert('Simulating payment gateway...')">Proceed to Payment</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section reveal">
+            <div class="about-content">
+                <h2 class="section-title">The <span>Vision</span></h2>
+                <div class="about-text glass-panel">
+                    <p>FrostFuel was born out of a relentless ambition to break the mold of traditional, lifeless corporate video. We believe that every frame should pulsate with energy, emotion, and cinematic grandeur.</p>
+                    <p>We are a league of visionaries, pixel pushers, and storytellers who refuse to settle for 'good enough'. Our mission? To forge visual experiences that don't just capture attention—they hold it hostage.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section & Footer -->
+        <section id="contact" class="contact-section reveal">
+            <h2 class="section-title">Get In <span>Touch</span></h2>
+            <div class="contact-grid">
+                <div class="contact-info glass-panel">
+                    <h3>Contact Information</h3>
+                    <p>Ready to ignite your next project? Reach out directly.</p>
+                    <ul class="contact-list">
+                        <li>Email: hello@frostfuel.com</li>
+                        <li>Location: Los Angeles, CA</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">YouTube</a>
+                    </div>
+                </div>
+                <div class="contact-form-container glass-panel">
+                    <form class="contact-form" onsubmit="event.preventDefault();">
+                        <div class="form-group">
+                            <label for="contact-name">Name</label>
+                            <input type="text" id="contact-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Email</label>
+                            <input type="email" id="contact-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>&copy; 2026 FrostFuel. All rights reserved.</p>
+        </footer>
+    </main>
+</body>
+</html>
